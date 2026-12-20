@@ -1,6 +1,5 @@
 # EventHive — Database Design & SQL Queries
 
-**Programming Hero | Batch 8 | Assignment 3 (B8A3)**
 
 ## Overview
 
