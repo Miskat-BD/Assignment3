@@ -53,7 +53,7 @@ All four queries are available in [`queries.sql`](./queries.sql).
 
 ## Viva / Interview Video
 
-[Watch Viva Video](https://drive.google.com/file/d/1j7jWjVGFHrewONBV1tOyAVrBNoyssF-m/view?usp=drive_link)
+[Watch Viva Video](https://drive.google.com/file/d/1O8BjBOVH5wd_MnEybFT2BkIfInqHA-YT/view?usp=sharing)
 
 ## Technologies Used
 
